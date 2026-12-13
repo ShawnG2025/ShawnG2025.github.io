@@ -27,7 +27,20 @@
 </div></header>
 <main class="wrap">
 <section id="about">
-<img class="portrait" src="portrait.webp" alt="Guo Xiao" width="413" height="579">
+<img class="portrait" src="portrait.webp" alt="Guo Xiao" width="228" height="285">
+<script>
+{
+  const portrait = document.currentScript.previousElementSibling;
+  const fallback = portrait.src;
+  let last;
+  try { last = sessionStorage.getItem('gx-portrait'); } catch {}
+  const choices = ['1', '2', '3', '4'].filter(id => id !== last);
+  const selected = choices[Math.floor(Math.random() * choices.length)];
+  portrait.addEventListener('error', () => { portrait.src = fallback; }, { once: true });
+  portrait.src = 'portraits/' + selected + '.webp';
+  try { sessionStorage.setItem('gx-portrait', selected); } catch {}
+}
+</script>
 <div>
 <h1>Guo Xiao <span lang="zh">郭虓</span></h1>
 <div class="role">Postdoctoral Fellow</div>
