@@ -35,7 +35,8 @@ p{margin-top:12px}
 .links a:hover{box-shadow:0 2px 8px #2876a32b;text-decoration:none;border-color:var(--blue)}
 h2{font-size:28px;margin:0 0 22px;border-bottom:1px solid var(--rule);padding-bottom:12px}
 h3{font-size:18px}
-.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:32px 24px}
+#sic{scroll-margin-top:96px}
 .project-figure{display:block;padding:5px;background:white;border:1px solid var(--rule);border-radius:6px;margin-bottom:15px;cursor:zoom-in}
 .project-figure:hover,.project-figure:focus-visible{border-color:var(--blue)}
 .project-figure img{display:block;width:100%;aspect-ratio:1.6;object-fit:contain}
