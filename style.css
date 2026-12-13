@@ -45,7 +45,12 @@ summary::-webkit-details-marker{display:none}
 summary svg{width:15px}
 details[open] svg.ChevronDown{transform:rotate(180deg)}
 .filters{gap:5px;margin-bottom:12px;flex-wrap:wrap}
-#publications article{padding:19px 0;border-bottom:1px solid var(--rule);font-size:15px}
+#publications article{display:flow-root;padding:22px 0;border-bottom:1px solid var(--rule);font-size:15px}
+#publications article[hidden]{display:none}
+.paper-figure{float:left;width:23%;margin:0 24px 0 0;padding:5px;background:white;border:1px solid var(--rule);border-radius:6px;cursor:zoom-in}
+.paper-figure:hover,.paper-figure:focus-visible{border-color:var(--blue)}
+.paper-figure img{display:block;width:100%;aspect-ratio:1.65;object-fit:contain}
+#publications article:has(.paper-figure)>:not(.paper-figure){margin-left:calc(23% + 24px)}
 #publications h3 a{color:inherit}
 #publications h3 a:hover,#publications svg{color:var(--blue)}
 #publications p{margin:6px 0 3px}
@@ -61,6 +66,8 @@ footer a:last-child{margin-left:auto}
 header .wrap{gap:10px}
 }
 @media(max-width:760px){
+.paper-figure{float:none;display:block;width:min(100%,380px);margin:0 auto 16px}
+#publications article:has(.paper-figure)>:not(.paper-figure){margin-left:0}
 header .wrap{height:62px}
 #menu{display:block}
 nav{position:absolute;top:100%;background:var(--bg);width:100%;left:0;box-shadow:0 9px 12px #09141a10;padding:12px;display:none;align-items:stretch;flex-direction:column}
