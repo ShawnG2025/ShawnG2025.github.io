@@ -36,7 +36,9 @@ p{margin-top:12px}
 h2{font-size:28px;margin:0 0 22px;border-bottom:1px solid var(--rule);padding-bottom:12px}
 h3{font-size:18px}
 .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.projects img{display:block;width:100%;aspect-ratio:1.86;object-fit:cover;border-radius:6px;margin-bottom:15px}
+.project-figure{display:block;padding:5px;background:white;border:1px solid var(--rule);border-radius:6px;margin-bottom:15px;cursor:zoom-in}
+.project-figure:hover,.project-figure:focus-visible{border-color:var(--blue)}
+.project-figure img{display:block;width:100%;aspect-ratio:1.6;object-fit:contain}
 .projects article{display:flex;flex-direction:column}
 .projects p{margin:8px 0 14px;font-size:15px}
 details{margin-top:auto}
