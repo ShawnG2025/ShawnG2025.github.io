@@ -27,7 +27,8 @@ document.addEventListener('keydown', e => {
 const links = [...nav.querySelectorAll('a')];
 const sections = links.map(link => document.querySelector(link.hash));
 function activeLink() {
-  const index = Math.max(0, sections.findLastIndex(section => section.getBoundingClientRect().top <= 115));
+  const atBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+  const index = atBottom ? sections.length - 1 : Math.max(0, sections.findLastIndex(section => section.getBoundingClientRect().top <= 115));
   links.forEach((link, n) => {
     if (index === n) link.setAttribute('aria-current','location');
     else link.removeAttribute('aria-current');
