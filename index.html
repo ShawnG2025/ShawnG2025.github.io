@@ -34,7 +34,7 @@
   const fallback = portrait.src;
   let last;
   try { last = sessionStorage.getItem('gx-portrait'); } catch {}
-  const choices = ['1', '2', '3', '4'].filter(id => id !== last);
+  const choices = ['1', '3', '4'].filter(id => id !== last);
   const selected = choices[Math.floor(Math.random() * choices.length)];
   portrait.addEventListener('error', () => { portrait.src = fallback; }, { once: true });
   portrait.src = 'portraits/' + selected + '.webp';
@@ -142,7 +142,7 @@
 <article data-kind="3">
 <h3>Robust Photoacoustic Visual Servoing Under Streak Noise via Discrete Cosine Transform Feature Mapping</h3>
 <p><strong>X. Guo</strong>, X. Luo, and L. Liu<sup>*</sup></p>
-<div><em>2026 International Conference on Biomimetic Intelligence and Robotics (ICBiR 2026)</em>. Accepted for presentation.</div>
+<div><em>2026 International Conference on Biomimetic Intelligence and Robotics (ICBiR 2026)</em>. Published online.</div>
 </article>
 <article data-kind="3">
 <a class="paper-figure" href="figures/calibration.webp" target="_blank" rel="noopener" title="Open full-size figure"><img src="figures/calibration.webp" alt="Robotic photoacoustic imaging system for calibration" decoding="async"></a>
