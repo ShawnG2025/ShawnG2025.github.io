@@ -67,6 +67,7 @@ sup{line-height:0}
 footer{gap:14px;flex-wrap:wrap;border-top:1px solid var(--rule);padding:25px 0;font-size:14px}
 footer a:last-child{margin-left:auto}
 @media(max-width:900px){
+nav a{padding-inline:7px}
 #about{grid-template-columns:190px 1fr;gap:34px}
 header .wrap{gap:10px}
 }
